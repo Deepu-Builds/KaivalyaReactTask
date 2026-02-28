@@ -22,7 +22,7 @@ const ProductPreview = () => {
       try {
         setLoading(true);
 
-        // Fetch main product
+
         const response = await fetch(
           `https://fakestoreapi.com/products/${id}`
         );
@@ -34,7 +34,7 @@ const ProductPreview = () => {
         const data = await response.json();
         setProduct(data);
 
-        // Fetch related products by category
+
         const relatedRes = await fetch(
           `https://fakestoreapi.com/products/category/${data.category}`
         );
@@ -95,10 +95,10 @@ const ProductPreview = () => {
   return (
     <div className="max-w-7xl mx-auto px-6 py-16">
 
-      {/* Product Section */}
+
       <div className="grid md:grid-cols-2 gap-16 mb-20">
 
-        {/* Image */}
+
         <div className="bg-white p-10 rounded-2xl border border-gray-100 flex items-center justify-center">
           <img
             src={product.image}
@@ -107,7 +107,7 @@ const ProductPreview = () => {
           />
         </div>
 
-        {/* Details */}
+
         <div>
           <p className="text-sm uppercase text-gray-500 tracking-wide mb-2">
             {product.category}
@@ -117,7 +117,7 @@ const ProductPreview = () => {
             {product.title}
           </h1>
 
-          {/* Rating */}
+
           <div className="flex items-center gap-2 mb-6">
             <div className="flex items-center text-yellow-500">
               <FaStar />
@@ -153,7 +153,7 @@ const ProductPreview = () => {
         </div>
       </div>
 
-      {/* Related Products */}
+
       {relatedProducts.length > 0 && (
         <div>
           <h2 className="text-2xl font-bold mb-10">

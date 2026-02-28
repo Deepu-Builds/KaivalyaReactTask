@@ -151,7 +151,7 @@ const Checkout = () => {
         </button>
       </div>
 
-      {/* Order Summary */}
+
       <div className="border rounded-xl p-6 h-fit">
         <h2 className="text-xl font-semibold mb-6">Order Summary</h2>
 

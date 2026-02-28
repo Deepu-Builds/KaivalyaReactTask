@@ -26,7 +26,8 @@ const Cart = () => {
       <h1 className="text-3xl font-semibold mb-10">Your Cart</h1>
 
       <div className="grid md:grid-cols-3 gap-10">
-        {/* Cart Items */}
+
+
         <div className="md:col-span-2 space-y-6">
           {cart.map((item) => (
             <div
@@ -47,7 +48,9 @@ const Cart = () => {
               </div>
 
               <div className="flex items-center gap-4">
-                {/* Quantity Controls */}
+
+
+
                 <button
                   onClick={() =>
                     dispatch({
@@ -80,7 +83,7 @@ const Cart = () => {
                   +
                 </button>
 
-                {/* Remove */}
+
                 <button
                   onClick={() =>
                     dispatch({
@@ -97,7 +100,7 @@ const Cart = () => {
           ))}
         </div>
 
-        {/* Order Summary */}
+
         <div className="border rounded-xl p-6 h-fit">
           <h2 className="text-xl font-semibold mb-6">Order Summary</h2>
 
